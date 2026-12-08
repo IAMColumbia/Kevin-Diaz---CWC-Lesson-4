@@ -229,7 +229,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e7cda1cb6af8884b929cef820d2a410, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
-  enemyPrefab: {fileID: 0}
+  enemyPrefab: {fileID: 6664561727132672161, guid: bcf66219e8c14624da168bb18804c1ee, type: 3}
 --- !u!4 &1105381495
 Transform:
   m_ObjectHideFlags: 0
@@ -765,7 +765,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b1952c940c1c1e64aaa16eeb3148437f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  playerSpeed: 200
+  playerSpeed: 300
 --- !u!1 &1909641687
 GameObject:
   m_ObjectHideFlags: 0
